@@ -1,0 +1,1 @@
+rootProject.name = "Chapter3_Challenge_BrandedWeatherWidget"
