@@ -1,4 +1,4 @@
-# Chapter 3 Challenge: Branded Weather Widget - Aero Dynamics
+# Branded Weather Widget - Aero Dynamics
 
 ## Company Choice: Aero Dynamics
 **Industry:** Aviation Technology & Weather Systems
